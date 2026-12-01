@@ -28,4 +28,4 @@ Highest Rating: 9.0
 Top Movie: Avengers - Action
 
 ## 👩‍💻 Author
-Javilla Mae
+Javilla Owomugisha
